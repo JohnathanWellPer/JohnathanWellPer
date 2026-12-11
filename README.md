@@ -1,123 +1,47 @@
 <div align="center">
-  <h1>Hello, World! I'm Johnathan Pereira</h1>
+  <h1>Johnathan Wellington Pereira</h1>
   <p>
-    <em>Information Technology | Systems Development</em><br>
-    <em>Tecnologia da Informação | Desenvolvimento de Sistemas</em>
+    <em>IT &amp; Systems Development Student — Building Practical Solutions with Code &amp; Automation</em><br>
+    <em>Estudante de TI e Desenvolvimento de Sistemas — Construindo Soluções Práticas com Código e Automação</em>
   </p>
   <p>
-    <b>Choose your language:</b><br>
-    <b>Escolha seu idioma:</b><br>
-    <a href="#english">English</a> | <a href="#portuguese">Português</a>
+    <strong>Pirassununga, SP (Remote or Regional)</strong> • <strong>English: Intermediate / Technical</strong>
+  </p>
+  <p>
+    <a href="https://johnathanpereira.com.br/"><img src="https://img.shields.io/badge/Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/johnathanwellper/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://wa.me/5519999871108"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+    <a href="mailto:johnathanwellper@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
 </div>
 
-<br/>
+---
+
+### Applied Engineering &amp; Focus Areas
+
+> Combining hands-on technical support experience with **UNIVESP (B.S. in Information Technology, 3rd sem.)** and **ETEC (Systems Development, 2nd mod.)** studies. Every weekly topic is used as theoretical foundation to build testable, real-world tools.
+
+- **Back-end &amp; Automation:** [Python](https://docs.python.org/3/), [unittest](https://docs.python.org/3/library/unittest.html), [PHP](https://www.php.net/docs.php), [MySQL](https://dev.mysql.com/doc/), [XAMPP](https://www.apachefriends.org/)
+- **Web &amp; Tooling:** [JavaScript](https://developer.mozilla.org/docs/Web/JavaScript), [HTML5](https://developer.mozilla.org/docs/Web/HTML), [CSS3](https://developer.mozilla.org/docs/Web/CSS), [Git](https://git-scm.com/doc), [GitHub](https://docs.github.com/), [Cloudflare](https://developers.cloudflare.com/), [Google Cloud](https://cloud.google.com/docs)
+- **AI-Assisted Workflow:** [Google Gemini](https://gemini.google.com/), [Antigravity](https://antigravity.google/)
+
+---
+
+### Featured Repositories &amp; Applied Projects
+
+| Repository / Project | Operational Focus | Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **Lab Equipment Borrower** | Encapsulated OOP asset custody &amp; loan guardrails (`6` `unittest` cases) | Python, OOP | [Open](https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_3/programacao_orientada_a_objetos/semana_1/lab_equipment_borrower) |
+| **LGPD Data Anonymizer** | Deterministic PII masking (`CPF`, email, salary) in CSV pipelines | Python, CSV | [Open](https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_1/etica_cidadania_e_sociedade/semana_1/lgpd_data_anonymizer) |
+| **Diagnostic CLI** | Deterministic L1 hardware, network, and OS troubleshooting tree | Python, CLI | [Open](https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_2/algoritmos_e_programacao_de_computadores_1/semana_1/diagnostic_cli) |
+| **DB Setup Wizard** | Idempotent MySQL schema provisioning via PHP with `try...catch` | PHP, MySQL, XAMPP | [Open](https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas/tree/main/modulo_2/tecnologia_da_informacao_2/agenda_1/db_setup_wizard) |
+| **UNIVESP TI Lab** | `9` applied engineering projects across semesters 1–3 | Python, JS, Web | [Repo](https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao) |
+| **ETEC DS Lab** | `7` web, PHP/MySQL, and architecture deliverables | PHP, MySQL, JS | [Repo](https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas) |
+| **SENAI Cloud &amp; AI Lab** | Structured prompt engineering tooling (`PromptCraft`) | HTML5, CSS3, JS, Cloud | [Repo](https://github.com/JohnathanWellPer/senai-fundamentos_de_inteligencia_artificial_generativa_-_google_cloud) |
+
+---
 
 <div align="center">
-  <h3>Tech Stack & Tools<br>Tecnologias & Ferramentas</h3>
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/Google%20Chrome-4285F4?style=for-the-badge&logo=GoogleChrome&logoColor=white" alt="Google Chrome" />
-  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/GitHub%20CLI-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub CLI" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
-  <img src="https://img.shields.io/badge/WSL-0a97f5?style=for-the-badge&logo=linux&logoColor=white" alt="WSL" />
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Obsidian-483699?style=for-the-badge&logo=obsidian&logoColor=white" alt="Obsidian" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
-  <img src="https://img.shields.io/badge/Windows%20Terminal-4D4D4D?style=for-the-badge&logo=windows-terminal&logoColor=white" alt="Windows Terminal" />
-  <img src="https://img.shields.io/badge/Notepad++-90E59A?style=for-the-badge&logo=notepadplusplus&logoColor=black" alt="Notepad++" />
-  <img src="https://img.shields.io/badge/XAMPP-F37623?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" />
-  <img src="https://img.shields.io/badge/Antigravity_CLI-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity CLI" />
-</div>
-
-<br/>
-<hr/>
-<br/>
-
-<div align="center">
-  <h2>My Site<br>Meu Site</h2>
-  <a href="https://johnathanpereira.com.br" target="_blank">
-    <img src="https://img.shields.io/badge/Website-johnathanpereira.com.br-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Personal Website">
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <h2>Featured Repositories<br>Repositórios em Destaque</h2>
-  <a href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao">
-    <img src="https://img.shields.io/badge/UNIVESP-Bachelor_of_Information_Technology-D13239?style=for-the-badge&logo=github&logoColor=white" alt="UNIVESP Portfolio">
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas">
-    <img src="https://img.shields.io/badge/ETEC-Systems_Development_Technician-B30000?style=for-the-badge&logo=github&logoColor=white" alt="ETEC Portfolio">
-  </a>
-</div>
-
-<br/>
-<hr/>
-<br/>
-
-<div id="english"></div>
-
-<div align="center">
-  <h2>Profile</h2>
-</div>
-
-**Education:**
-- **Bachelor of Information Technology** - UNIVESP (currently finishing semester 3 of 6)
-- **Technical Degree in Systems Development** - ETEC (currently finishing module 2 of 3)
-- **Technical Degree in Commerce** - ETEC
-- **Foundations of Generative AI (Google Cloud)** - SENAI
-
-<br/>
-<hr/>
-<br/>
-
-<div id="portuguese"></div>
-
-<div align="center">
-  <h2>Perfil</h2>
-</div>
-
-**Formação Acadêmica:**
-- **Bacharelado em Tecnologia da Informação** - UNIVESP (concluindo o 3º semestre de 6)
-- **Técnico em Desenvolvimento de Sistemas** - ETEC (concluindo o 2º módulo de 3)
-- **Técnico em Comércio** - ETEC
-- **Fundamentos de Inteligência Artificial Generativa (Google Cloud)** - SENAI
-
-<br/>
-<hr/>
-<br/>
-
-<div align="center">
-  <h2>GitHub Stats<br>Estatísticas do GitHub</h2>
-  <img src="https://github-readme-stats-mu-two-29.vercel.app/api?username=JohnathanWellPer&show_icons=true&theme=dark&hide_border=true&title_color=0077B5&icon_color=0077B5" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-mu-two-29.vercel.app/api/top-langs/?username=JohnathanWellPer&layout=compact&theme=dark&hide_border=true&title_color=0077B5" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <h3>Contact<br>Contato</h3>
-  <a href="https://www.linkedin.com/in/johnathanwellper/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:johnathanwellper@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://wa.me/5519999871108" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
-  </a>
+  <img src="https://github-readme-stats-mu-two-29.vercel.app/api?username=JohnathanWellPer&show_icons=true&hide_border=true&title_color=00ff66&icon_color=00ff66&bg_color=070d26&text_color=f8fafc" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-mu-two-29.vercel.app/api/top-langs/?username=JohnathanWellPer&layout=compact&hide_border=true&title_color=00ff66&bg_color=070d26&text_color=f8fafc" alt="Top Languages" />
 </div>
