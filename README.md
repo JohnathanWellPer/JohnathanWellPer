@@ -19,7 +19,7 @@
 
 ### Applied Engineering &amp; Focus Areas
 
-> Combining hands-on technical support experience with **UNIVESP (B.S. in Information Technology, 3rd sem.)** and **ETEC (Systems Development, 2nd mod.)** studies. Every weekly topic is used as theoretical foundation to build testable, real-world tools.
+> Combining hands-on technical support experience with **UNIVESP (B.S. in Information Technology — advancing to 4th sem., Feb 2027)** and **ETEC (Systems Development — advancing to Module 3, Feb 2027)** studies (currently on academic recess). Every weekly topic is used as theoretical foundation to build testable, real-world tools.
 
 - **Back-end &amp; Automation:** [Python](https://docs.python.org/3/), [unittest](https://docs.python.org/3/library/unittest.html), [PHP](https://www.php.net/docs.php), [MySQL](https://dev.mysql.com/doc/), [XAMPP](https://www.apachefriends.org/)
 - **Web &amp; Tooling:** [JavaScript](https://developer.mozilla.org/docs/Web/JavaScript), [HTML5](https://developer.mozilla.org/docs/Web/HTML), [CSS3](https://developer.mozilla.org/docs/Web/CSS), [Git](https://git-scm.com/doc), [GitHub](https://docs.github.com/), [Cloudflare](https://developers.cloudflare.com/), [Google Cloud](https://cloud.google.com/docs)
@@ -53,9 +53,9 @@
     <img src="https://img.shields.io/badge/Official_Portfolio-0044FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Portfolio" />
   </a>
   <a href="https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao">
-    <img src="https://img.shields.io/badge/UNIVESP_TI-D13239?style=for-the-badge&logo=github&logoColor=white" alt="UNIVESP TI" />
+    <img src="https://img.shields.io/badge/UNIVESP_IT_Degree-D13239?style=for-the-badge&logo=academia&logoColor=white" alt="UNIVESP IT Degree" />
   </a>
   <a href="https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas">
-    <img src="https://img.shields.io/badge/ETEC_DS-D13239?style=for-the-badge&logo=github&logoColor=white" alt="ETEC DS" />
+    <img src="https://img.shields.io/badge/ETEC_Systems_Dev-0F766E?style=for-the-badge&logo=bookstack&logoColor=white" alt="ETEC Systems Dev" />
   </a>
 </div>
