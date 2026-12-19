@@ -19,11 +19,11 @@
 
 ### Applied Engineering &amp; Focus Areas
 
-> Combining hands-on technical support experience with **UNIVESP (B.S. in Information Technology — advancing to 4th sem., Feb 2027)** and **ETEC (Systems Development — advancing to Module 3, Feb 2027)** studies (currently on academic recess). Every weekly topic is used as theoretical foundation to build testable, real-world tools.
+> Combining hands-on technical support experience with **UNIVESP (B.S. in Information Technology — Semesters 1–3 completed; 4th in 1H/2027)**, **ETEC (Systems Development — Modules 1–2 completed; Module 3 in 1H/2027; Commerce Technician completed)**, and **SENAI (Generative AI — Google Cloud)**. Every topic is used as theoretical foundation to build testable, real-world tools.
 
 - **Back-end &amp; Automation:** [Python](https://docs.python.org/3/), [unittest](https://docs.python.org/3/library/unittest.html), [PHP](https://www.php.net/docs.php), [MySQL](https://dev.mysql.com/doc/), [XAMPP](https://www.apachefriends.org/)
 - **Web &amp; Tooling:** [JavaScript](https://developer.mozilla.org/docs/Web/JavaScript), [HTML5](https://developer.mozilla.org/docs/Web/HTML), [CSS3](https://developer.mozilla.org/docs/Web/CSS), [Git](https://git-scm.com/doc), [GitHub](https://docs.github.com/), [Cloudflare](https://developers.cloudflare.com/), [Google Cloud](https://cloud.google.com/docs)
-- **AI-Assisted Workflow:** [Google Gemini](https://gemini.google.com/), [Antigravity](https://antigravity.google/)
+- **AI-Assisted Workflow:** [Google Gemini](https://gemini.google.com/), [Antigravity](https://antigravity.google/), [Muse](https://muse.ai)
 
 ---
 
@@ -35,7 +35,7 @@
 | **LGPD Data Anonymizer** | Deterministic PII masking (`CPF`, email, salary) in CSV pipelines | Python, CSV | [Open](https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_1/etica_cidadania_e_sociedade/semana_1/lgpd_data_anonymizer) |
 | **Diagnostic CLI** | Deterministic L1 hardware, network, and OS troubleshooting tree | Python, CLI | [Open](https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao/tree/main/semestre_2/algoritmos_e_programacao_de_computadores_1/semana_1/diagnostic_cli) |
 | **DB Setup Wizard** | Idempotent MySQL schema provisioning via PHP with `try...catch` | PHP, MySQL, XAMPP | [Open](https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas/tree/main/modulo_2/tecnologia_da_informacao_2/agenda_1/db_setup_wizard) |
-| **UNIVESP TI Lab** | `9` applied engineering projects across semesters 1–3 | Python, JS, Web | [Repo](https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao) |
+| **UNIVESP TI Lab** | `11` applied engineering projects across semesters 1–3 | Python, JS, Web | [Repo](https://github.com/JohnathanWellPer/univesp-tecnologia_da_informacao) |
 | **ETEC DS Lab** | `7` web, PHP/MySQL, and architecture deliverables | PHP, MySQL, JS | [Repo](https://github.com/JohnathanWellPer/etec-desenvolvimento_de_sistemas) |
 | **SENAI Cloud &amp; AI Lab** | Structured prompt engineering tooling (`PromptCraft`) | HTML5, CSS3, JS, Cloud | [Repo](https://github.com/JohnathanWellPer/senai-fundamentos_de_inteligencia_artificial_generativa_-_google_cloud) |
 
